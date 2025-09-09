@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title || 'Modern Blog' %></title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-md py-4 px-6 flex justify-between items-center sticky top-0 z-50">
+    <a href="/" class="text-2xl font-bold text-indigo-600 flex items-center">
+      <i class="fas fa-blog mr-2"></i>BlogWave
+    </a>
+    
+    <div class="hidden md:flex space-x-6">
+      <a href="/" class="hover:text-indigo-600 transition">Home</a>
+      <a href="#features" class="hover:text-indigo-600 transition">Features</a>
+      <a href="#posts" class="hover:text-indigo-600 transition">Posts</a>
+      <a href="/admin/login" class="hover:text-indigo-600 transition">Admin</a>
+    </div>
+    
+    <button class="md:hidden text-2xl">
+      <i class="fas fa-bars"></i>
+    </button>
+  </nav>

@@ -1,0 +1,63 @@
+<%- include('partials/header', { title: 'Home' }) %>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-20 px-6">
+    <div class="container mx-auto max-w-4xl text-center">
+      <h1 class="text-4xl md:text-6xl font-bold mb-6">Welcome to <span class="typing-effect"></span></h1>
+      <p class="text-xl mb-8 max-w-2xl mx-auto">A modern blogging platform with stunning animations and powerful features.</p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a href="#posts" class="bg-white text-indigo-600 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition duration-300">Explore Posts</a>
+        <a href="/admin/login" class="bg-transparent border-2 border-white text-white font-bold py-3 px-8 rounded-full hover:bg-white hover:text-indigo-600 transition duration-300">Admin Panel</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-16 px-6">
+    <div class="container mx-auto max-w-6xl">
+      <h2 class="text-3xl font-bold text-center mb-12">Amazing Features</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Feature 1 -->
+        <div class="bg-white p-8 rounded-xl shadow-lg fade-in">
+          <div class="text-indigo-600 text-4xl mb-4">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Lightning Fast</h3>
+          <p class="text-gray-600">Optimized for speed and performance with modern technologies.</p>
+        </div>
+        
+        <!-- Feature 2 -->
+        <div class="bg-white p-8 rounded-xl shadow-lg fade-in">
+          <div class="text-indigo-600 text-4xl mb-4">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Fully Responsive</h3>
+          <p class="text-gray-600">Looks great on all devices from mobile to desktop.</p>
+        </div>
+        
+        <!-- Feature 3 -->
+        <div class="bg-white p-8 rounded-xl shadow-lg fade-in">
+          <div class="text-indigo-600 text-4xl mb-4">
+            <i class="fas fa-lock"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Secure Admin</h3>
+          <p class="text-gray-600">Protected admin panel with authentication and authorization.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Posts Section -->
+  <section id="posts" class="py-16 px-6 bg-gray-100">
+    <div class="container mx-auto max-w-6xl">
+      <h2 class="text-3xl font-bold text-center mb-4">Latest Posts</h2>
+      <p class="text-center text-gray-600 mb-12">Discover our most recent articles and stories</p>
+      
+      <div id="posts-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Posts will be loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+<%- include('partials/footer') %>
